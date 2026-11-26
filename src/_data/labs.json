@@ -1,7 +1,9 @@
 [
   {
     "title": "Fuddy",
-    "type": "Web App, Python, JavaScript",
+    "url": "/fuddy-proto-app",
+    "image": "Gregorius-Ferry-Fuddy.png",
+    "type": "Web App, JavaScript",
     "description": "Fuddy stands for Food Buddy, an Akinator-like app for food recommendation. Users are prompted with questions and will be given food recommendation as the result."
   },
   {
